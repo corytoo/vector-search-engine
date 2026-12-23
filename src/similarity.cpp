@@ -19,12 +19,6 @@ float dotProduct(const Vector& a, const Vector& b)
 
 float magnitude(const Vector& a)
 {
-    float result = 0.0f;
-
-    for(std::size_t i = 0; i < a.size(); i++) {
-        result += a[i]*a[i];
-    }
-
-    return std::sqrt(result);
+    return std::sqrt(dotproduct(a,a));
 }
 
