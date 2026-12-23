@@ -25,8 +25,6 @@ float magnitude(const Vector& a)
         result += a[i]*a[i];
     }
 
-    if(result == 0) throw std::invalid_argument("Zero vector");
-
     return std::sqrt(result);
 }
 
