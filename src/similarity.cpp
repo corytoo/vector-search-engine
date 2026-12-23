@@ -15,3 +15,17 @@ float dotProduct(const Vector& a, const Vector& b)
 
     return result;
 }
+
+float magnitude(const Vector& a)
+{
+    float result = 0.0f;
+
+    for(std::size_t i = 0; i < a.size(); i++) {
+        result += a[i]**2;
+    }
+
+    if(result == 0) throw std::invalid_argument("Zero vector");
+
+    return sqrt(result);
+}
+
