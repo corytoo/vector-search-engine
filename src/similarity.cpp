@@ -34,3 +34,19 @@ float cosineSimilarity(const Vector& a, const Vector& b)
     return dotProduct(a, b) / (magA * magB);
 }
 
+float euclideanDistance(const Vector& a, const Vector& b)
+{
+    float result = 0.0f;
+
+    if (a.size() != b.size()) {
+        throw std::invalid_argument("Vector dimension mismatch");
+    }
+
+    for (std::size_t i = 0; i < a.size(); i++) {
+        const float diff = a[i] - b[i];
+        result += diff * diff;
+    }
+
+    return std::sqrt(result);
+}
+
