@@ -1,6 +1,6 @@
 #include "similarity.h"
+#include <cmath>
 #include <stdexcept>
-#include <math>
 
 float dotProduct(const Vector& a, const Vector& b)
 {
@@ -19,7 +19,7 @@ float dotProduct(const Vector& a, const Vector& b)
 
 float magnitude(const Vector& a)
 {
-    return std::sqrt(dotproduct(a,a));
+    return std::sqrt(dotProduct(a,a));
 }
 
 float cosineSimilarity(const Vector& a, const Vector& b)
